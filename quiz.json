@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Why did the computer go to the doctor?",
+    "options": [
+      "It had a virus",
+      "It forgot its password",
+      "It was out of coffee",
+      "Its mouse ran away"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What do you call a belt made of watches?",
+    "options": [
+      "A time wrap",
+      "A waist of time",
+      "A tick-tock strap",
+      "A clock holster"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why don't robots ever get tired?",
+    "options": [
+      "They take power naps",
+      "They charge their batteries",
+      "They are always on vacation",
+      "They replaced sleep with updates"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What did the zero say to the eight?",
+    "options": [
+      "Nice belt",
+      "Big plans today?",
+      "You look round",
+      "Stop looping"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Why did the developer bring a ladder to work?",
+    "options": [
+      "To raise the bar",
+      "To climb the stack",
+      "To reach the top commit",
+      "To debug the ceiling"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What's a cat's favorite programming language?",
+    "options": [
+      "Meowthon",
+      "Purrl",
+      "Catr",
+      "Scratch"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "Why did the cookie cry?",
+    "options": [
+      "It got dunked",
+      "It felt crumby",
+      "It was half-baked",
+      "It missed the milk"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "What do you call a singing train?",
+    "options": [
+      "A loco-motive",
+      "A choo-choo chorus",
+      "A track band",
+      "A rail harmony"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Why did the scarecrow win an award?",
+    "options": [
+      "It was outstanding in its field",
+      "It had great fashion",
+      "It scared the crows politely",
+      "It posed for selfies"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "What do you get when you cross a snowman and a vampire?",
+    "options": [
+      "Frostbite",
+      "Ice fang",
+      "Snow dracula",
+      "Chilled out"
+    ],
+    "answer": 0
+  }
+]
